@@ -28,8 +28,8 @@
     "@leads/shared": "workspace:*",
     "date-fns": "^4.4.0",
     "effect": "catalog:",
-    "mailparser": "^3.14.5",
-    "nodemailer": "^10.6.0",
+    "mailparser": "^3.15.2",
+    "nodemailer": "^10.6.3",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.1/xlsx-0.20.1.tgz"
   },
   "devDependencies": {
