@@ -21,12 +21,12 @@
     "test:integration": "sh test-integration.sh"
   },
   "dependencies": {
-    "@alchemy.run/aws": "2.0.0-beta.87",
-    "@effect/platform-node": "4.1.4",
+    "@alchemy.run/aws": "2.0.0-beta.88",
+    "@effect/platform-node": "4.2.1",
     "@leads/lambda": "workspace:*",
     "@leads/pipeline": "workspace:*",
     "@leads/shared": "workspace:*",
-    "alchemy": "2.0.0-beta.87",
+    "alchemy": "2.0.0-beta.88",
     "effect": "catalog:"
   },
   "devDependencies": {
