@@ -33,13 +33,13 @@
     "@leads/pipeline": "workspace:*",
     "@leads/shared": "workspace:*",
     "effect": "catalog:",
-    "mailparser": "^3.14.5"
+    "mailparser": "^3.15.5"
   },
   "devDependencies": {
     "@leads/typescript-config": "workspace:*",
     "@leads/vitest-config": "workspace:*",
     "@types/aws-lambda": "^8.10.163",
-    "@types/mailparser": "^3.9.0",
+    "@types/mailparser": "^3.10.0",
     "@types/node": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
