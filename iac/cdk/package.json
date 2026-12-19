@@ -27,8 +27,8 @@
     "@leads/typescript-config": "workspace:*",
     "@leads/vitest-config": "workspace:*",
     "@types/node": "catalog:",
-    "aws-cdk": "^2.1143.0",
-    "tsx": "4.23.15",
+    "aws-cdk": "^2.1151.0",
+    "tsx": "4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
