@@ -22,7 +22,7 @@
     "@leads/shared": "workspace:*",
     "@leads/typescript-config": "workspace:*",
     "@leads/vitest-config": "workspace:*",
-    "@types/aws-lambda": "^8.10.163",
+    "@types/aws-lambda": "^8.10.165",
     "@types/node": "catalog:",
     "@types/voca": "^1.4.6",
     "typescript": "catalog:",
